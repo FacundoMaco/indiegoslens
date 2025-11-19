@@ -1,0 +1,29 @@
+.footer {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--secondary-color);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: auto;
+    /* Push to bottom if content is short */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.footer-socials {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.social-link {
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: var(--primary-color);
+}

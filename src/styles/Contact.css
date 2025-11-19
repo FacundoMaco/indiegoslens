@@ -1,0 +1,29 @@
+.contact-section {
+    padding: var(--spacing-xxl) 0;
+    background-color: var(--bg-color);
+    text-align: center;
+}
+
+.contact-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    margin-bottom: var(--spacing-lg);
+    color: #fff;
+}
+
+.contact-cta {
+    display: inline-block;
+    font-size: 1.5rem;
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.contact-cta:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+    transform: scale(1.05);
+}
